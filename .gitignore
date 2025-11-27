@@ -1,0 +1,14 @@
+# Ignoruj środowisko wirtualne
+.venv/
+venv/
+
+# Cache Pythona
+__pycache__/
+*.pyc
+*.pyo
+
+# Pliki logów
+*.log
+
+# Pliki konfiguracyjne środowiska
+.env
